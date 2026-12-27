@@ -1,0 +1,6 @@
+sentence=input("Enter a sentence: ")
+occurrence = input("Enter a occurrence: ")
+count=sentence.count(occurrence)
+print(count)
+sentence = sentence.replace(occurrence, "C++")
+print(sentence)

@@ -1,0 +1,6 @@
+l1 = (8,3,5,5, 6)
+print(l1)
+l2 = (1,)
+print (l2)
+a=l1.count(5)
+print(a)
